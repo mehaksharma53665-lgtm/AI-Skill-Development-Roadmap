@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "title": "AI Foundations",
+    "level": "Beginner",
+    "duration": "1\u20132 weeks",
+    "icon": "\u2726",
+    "description": "Understand what Artificial Intelligence is and where it is used.",
+    "topics": [
+      "What is AI?",
+      "Types of AI",
+      "Everyday AI examples",
+      "AI ethics and responsible use"
+    ],
+    "resources": [
+      {
+        "name": "Elements of AI",
+        "url": "https://www.elementsofai.com/"
+      },
+      {
+        "name": "Google AI",
+        "url": "https://ai.google/"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Python Programming",
+    "level": "Beginner",
+    "duration": "3\u20134 weeks",
+    "icon": "\u2318",
+    "description": "Learn the programming basics used in AI and data work.",
+    "topics": [
+      "Variables and data types",
+      "Conditions and loops",
+      "Functions",
+      "Lists and dictionaries",
+      "Working with files"
+    ],
+    "resources": [
+      {
+        "name": "Python Tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "name": "Google Colab",
+        "url": "https://colab.research.google.com/"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Math for AI",
+    "level": "Beginner",
+    "duration": "2\u20133 weeks",
+    "icon": "\u2211",
+    "description": "Build a useful foundation in the maths behind machine learning.",
+    "topics": [
+      "Basic algebra",
+      "Graphs and functions",
+      "Probability",
+      "Statistics",
+      "Vectors and matrices"
+    ],
+    "resources": [
+      {
+        "name": "Khan Academy",
+        "url": "https://www.khanacademy.org/math"
+      },
+      {
+        "name": "3Blue1Brown",
+        "url": "https://www.3blue1brown.com/"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Data Skills",
+    "level": "Intermediate",
+    "duration": "2\u20133 weeks",
+    "icon": "\u25a4",
+    "description": "Learn how to explore, clean and understand datasets.",
+    "topics": [
+      "Spreadsheets and CSV",
+      "NumPy basics",
+      "Pandas basics",
+      "Data cleaning",
+      "Charts and visualisation"
+    ],
+    "resources": [
+      {
+        "name": "Kaggle Learn",
+        "url": "https://www.kaggle.com/learn"
+      },
+      {
+        "name": "Pandas Guide",
+        "url": "https://pandas.pydata.org/docs/"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Machine Learning",
+    "level": "Intermediate",
+    "duration": "4\u20135 weeks",
+    "icon": "\u2301",
+    "description": "Understand how models learn patterns from examples.",
+    "topics": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Training and testing",
+      "Model evaluation",
+      "Overfitting basics"
+    ],
+    "resources": [
+      {
+        "name": "Google ML Crash Course",
+        "url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      {
+        "name": "Scikit-learn",
+        "url": "https://scikit-learn.org/stable/"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Deep Learning",
+    "level": "Advanced",
+    "duration": "4\u20136 weeks",
+    "icon": "\u25ce",
+    "description": "Explore neural networks and multi-layer learning systems.",
+    "topics": [
+      "Neural network basics",
+      "Activation functions",
+      "Image recognition concepts",
+      "TensorFlow or PyTorch basics"
+    ],
+    "resources": [
+      {
+        "name": "TensorFlow Tutorials",
+        "url": "https://www.tensorflow.org/tutorials"
+      },
+      {
+        "name": "PyTorch Tutorials",
+        "url": "https://pytorch.org/tutorials/"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Generative AI & NLP",
+    "level": "Advanced",
+    "duration": "3\u20134 weeks",
+    "icon": "\u2727",
+    "description": "Explore language models, prompts and generative AI applications.",
+    "topics": [
+      "Natural Language Processing",
+      "Large language model concepts",
+      "Prompt design",
+      "Embeddings and retrieval basics",
+      "Responsible AI"
+    ],
+    "resources": [
+      {
+        "name": "Hugging Face Course",
+        "url": "https://huggingface.co/learn"
+      },
+      {
+        "name": "OpenAI Platform Docs",
+        "url": "https://platform.openai.com/docs/"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Build AI Projects",
+    "level": "Advanced",
+    "duration": "Ongoing",
+    "icon": "\u26a1",
+    "description": "Apply what you learned by building and documenting small projects.",
+    "topics": [
+      "Create a data dashboard",
+      "Build a simple prediction demo",
+      "Create a text classifier demo",
+      "Publish code on GitHub",
+      "Write a project README"
+    ],
+    "resources": [
+      {
+        "name": "GitHub Skills",
+        "url": "https://skills.github.com/"
+      },
+      {
+        "name": "Kaggle Competitions",
+        "url": "https://www.kaggle.com/competitions"
+      }
+    ]
+  }
+]
